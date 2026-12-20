@@ -4,90 +4,175 @@
   "legenda": "Vista livre para o verde, no alto da colina",
   "w": 576,
   "h": 1024,
-  "origem": "WhatsApp Video 2026-12-19 at 04.23.34.mp4@26.5s"
+  "origem": "WhatsApp Video 2026-12-19 at 04.23.34.mp4@26.5s",
+  "grupo": "ap"
  },
  {
-  "src": "assets/fotos/02-sala.jpg",
+  "src": "assets/fotos/02-janela.jpg",
+  "legenda": "Janelas amplas: luz natural e verde o dia todo",
+  "w": 1200,
+  "h": 1600,
+  "origem": "Material Mari/29 de set. de 2026/IMG_2425.JPEG",
+  "grupo": "ap"
+ },
+ {
+  "src": "assets/fotos/03-sala.jpg",
   "legenda": "Sala clara, com piso frio e iluminação nova",
   "w": 1200,
   "h": 1600,
-  "origem": "WhatsApp Image 2026-12-19 at 05.11.56 (1).jpeg"
+  "origem": "Material Mari/29 de set. de 2026/IMG_2406.JPEG",
+  "grupo": "ap"
  },
  {
-  "src": "assets/fotos/03-quarto.jpg",
+  "src": "assets/fotos/04-quarto.jpg",
   "legenda": "Quarto com janela para as árvores",
   "w": 1200,
   "h": 1600,
-  "origem": "WhatsApp Image 2026-12-19 at 05.11.56.jpeg"
+  "origem": "Material Mari/29 de set. de 2026/IMG_2402.JPEG",
+  "grupo": "ap"
  },
  {
-  "src": "assets/fotos/04-quarto-2.jpg",
+  "src": "assets/fotos/05-quarto-2.jpg",
   "legenda": "Segundo quarto, com ponto para ar-condicionado",
   "w": 1200,
   "h": 1600,
-  "origem": "WhatsApp Image 2026-12-19 at 05.11.57 (1).jpeg"
+  "origem": "Material Mari/29 de set. de 2026/IMG_2408.JPEG",
+  "grupo": "ap"
  },
  {
-  "src": "assets/fotos/05-banheiro.jpg",
+  "src": "assets/fotos/06-banheiro.jpg",
   "legenda": "Banheiro com hidráulica nova, box e bancada de granito",
   "w": 1200,
   "h": 1600,
-  "origem": "WhatsApp Image 2026-12-19 at 05.11.58 (1).jpeg"
+  "origem": "Material Mari/29 de set. de 2026/IMG_2412.JPEG",
+  "grupo": "ap"
  },
  {
-  "src": "assets/fotos/06-cozinha.jpg",
+  "src": "assets/fotos/07-cozinha.jpg",
   "legenda": "Cozinha com bancada de granito",
   "w": 1200,
   "h": 1600,
-  "origem": "WhatsApp Image 2026-12-19 at 05.11.58.jpeg"
+  "origem": "Material Mari/29 de set. de 2026/IMG_2413.JPEG",
+  "grupo": "ap"
  },
  {
-  "src": "assets/fotos/07-cozinha-area.jpg",
-  "legenda": "Cozinha e área de serviço, ventiladas",
+  "src": "assets/fotos/08-area-servico.jpg",
+  "legenda": "Área de serviço ventilada, depois da cozinha",
   "w": 1200,
   "h": 1600,
-  "origem": "WhatsApp Image 2026-12-19 at 05.11.57 (3).jpeg"
+  "origem": "Material Mari/29 de set. de 2026/IMG_2415.JPEG",
+  "grupo": "ap"
  },
  {
-  "src": "assets/fotos/08-corredor.jpg",
+  "src": "assets/fotos/09-corredor.jpg",
   "legenda": "Portas internas e rodapés novos",
   "w": 1200,
   "h": 1600,
-  "origem": "WhatsApp Image 2026-12-19 at 05.11.57 (2).jpeg"
+  "origem": "WhatsApp Image 2026-12-19 at 05.11.57 (2).jpeg",
+  "grupo": "ap"
  },
  {
-  "src": "assets/fotos/09-ambiente.jpg",
+  "src": "assets/fotos/10-quarto-porta.jpg",
   "legenda": "Tudo clarinho: paredes, piso e portas",
   "w": 1200,
   "h": 1600,
-  "origem": "WhatsApp Image 2026-12-19 at 05.11.57 (4).jpeg"
- },
- {
-  "src": "assets/fotos/10-quarto-janela.jpg",
-  "legenda": "Janelas amplas: muita luz e ventilação",
-  "w": 1200,
-  "h": 1600,
-  "origem": "WhatsApp Image 2026-12-19 at 05.11.57.jpeg"
+  "origem": "Material Mari/29 de set. de 2026/IMG_2407.JPEG",
+  "grupo": "ap"
  },
  {
   "src": "assets/fotos/11-vaga.jpg",
-  "legenda": "Vaga de garagem livre, cercada de verde",
-  "w": 576,
-  "h": 1024,
-  "origem": "WhatsApp Video 2026-12-19 at 04.23.34.mp4@30.5s"
+  "legenda": "Estacionamento interno, cercado de verde",
+  "w": 1200,
+  "h": 1600,
+  "origem": "Material Mari/29 de set. de 2026/IMG_2403.JPEG",
+  "grupo": "ap"
  },
  {
   "src": "assets/fotos/12-verde.jpg",
-  "legenda": "Da janela, só árvores",
-  "w": 576,
-  "h": 1024,
-  "origem": "WhatsApp Video 2026-12-19 at 04.27.55.mp4@4.5s"
+  "legenda": "Da janela, só árvores e o horizonte",
+  "w": 1200,
+  "h": 1600,
+  "origem": "Material Mari/29 de set. de 2026/IMG_2426.JPEG",
+  "grupo": "ap"
  },
  {
   "src": "assets/fotos/13-fechadura.jpg",
   "legenda": "Fechadura eletrônica na porta de entrada",
-  "w": 576,
-  "h": 1024,
-  "origem": "WhatsApp Video 2026-12-19 at 04.27.55.mp4@0.6s"
+  "w": 720,
+  "h": 1280,
+  "origem": "Material Mari/29 de set. de 2026/IMG_2420.MP4@4.5s",
+  "grupo": "ap"
+ },
+ {
+  "src": "assets/fotos/l01-espaco-kids.jpg",
+  "legenda": "Espaço kids, com o minimercado 24h em frente",
+  "w": 1200,
+  "h": 1600,
+  "origem": "Material Mari/29 de set. de 2026/IMG_2448.JPEG",
+  "grupo": "lazer"
+ },
+ {
+  "src": "assets/fotos/l02-minimercado.jpg",
+  "legenda": "Minimercado 24h dentro do condomínio",
+  "w": 720,
+  "h": 1280,
+  "origem": "Material Mari/29 de set. de 2026/IMG_2449.MP4@6.0s",
+  "grupo": "lazer"
+ },
+ {
+  "src": "assets/fotos/l03-parquinho.jpg",
+  "legenda": "Parquinho no gramado, com a quadra ao fundo",
+  "w": 1200,
+  "h": 1600,
+  "origem": "Material Mari/29 de set. de 2026/IMG_2440.JPEG",
+  "grupo": "lazer"
+ },
+ {
+  "src": "assets/fotos/l04-quadra.jpg",
+  "legenda": "Quadra para futebol e vôlei",
+  "w": 1200,
+  "h": 1600,
+  "origem": "Material Mari/29 de set. de 2026/IMG_2445.JPEG",
+  "grupo": "lazer"
+ },
+ {
+  "src": "assets/fotos/l05-churrasqueira.jpg",
+  "legenda": "Área de churrasqueira",
+  "w": 1200,
+  "h": 1600,
+  "origem": "Material Mari/29 de set. de 2026/IMG_2443.JPEG",
+  "grupo": "lazer"
+ },
+ {
+  "src": "assets/fotos/l06-academia.jpg",
+  "legenda": "Equipamentos de ginástica ao ar livre",
+  "w": 1200,
+  "h": 1600,
+  "origem": "Material Mari/29 de set. de 2026/IMG_2444.JPEG",
+  "grupo": "lazer"
+ },
+ {
+  "src": "assets/fotos/l07-casinha.jpg",
+  "legenda": "Casinha de madeira para as crianças",
+  "w": 1200,
+  "h": 1600,
+  "origem": "Material Mari/29 de set. de 2026/IMG_2447.JPEG",
+  "grupo": "lazer"
+ },
+ {
+  "src": "assets/fotos/l08-ruas.jpg",
+  "legenda": "Ruas internas arborizadas",
+  "w": 1200,
+  "h": 1600,
+  "origem": "Material Mari/29 de set. de 2026/IMG_2434.JPEG",
+  "grupo": "lazer"
+ },
+ {
+  "src": "assets/fotos/l09-jardim.jpg",
+  "legenda": "Jardins e escadas à sombra das mangueiras",
+  "w": 1200,
+  "h": 1600,
+  "origem": "Material Mari/29 de set. de 2026/IMG_2429.JPEG",
+  "grupo": "lazer"
  }
 ]
